@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mis 3 películas favoritas</title>
+    <style>
+      :root { --accent: #6ec1e4; --ink:#222; --paper:#fff; }
+      *{box-sizing:border-box}
+      body{
+        margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+        color:var(--ink);
+        background: linear-gradient(180deg, #f0f7ff 0%, #ffffff 30%);
+      }
+      .wrap{ max-width: 900px; margin: 40px auto; padding: 0 20px; }
+      header h1{ margin:0 0 10px; font-size: clamp(28px, 4vw, 40px); }
+      section.movie{ display:grid; grid-template-columns: 240px 1fr; gap: 20px; align-items:start; margin: 28px 0; padding: 18px; background: #fff; border:1px solid #e6eef7; border-radius: 16px; box-shadow: 0 4px 14px rgba(0,0,0,.05); }
+      section.movie h2{ margin:0 0 8px; font-size: clamp(20px, 3vw, 28px); }
+      section.movie img{ width: 100%; height: auto; border-radius: 12px; display:block; }
+      .meta a{ display:inline-block; margin-right:12px; margin-top:8px; text-decoration:none; border:1px solid #d0e7f7; padding:8px 12px; border-radius:10px; }
+      .meta a:hover{ background:#e8f5ff }
+      @media (max-width:700px){ section.movie{ grid-template-columns:1fr; } }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>Mis 3 películas favoritas</h1>
+      </header>
+
+      <section class="movie" id="aquamarine">
+        <img src="aquamarine.jpg" alt="Aquamarine" />
+        <div class="meta">
+          <h2>Aquamarine</h2>
+          <p>
+            Una comedia familiar con un toque mágico: dos amigas encuentran a una sirena que les enseña sobre la amistad, la valentía y el amor propio. Me gusta porque es ligera, divertida y transmite mensajes positivos de amistad y confianza en ti misma.
+          </p>
+          <a href="https://www.youtube.com/results?search_query=Aquamarine+trailer+espa%C3%B1ol" target="_blank" rel="noopener">Ver tráiler en YouTube</a>
+          <a href="https://www.google.com/search?q=Aquamarine+IMDb" target="_blank" rel="noopener">Más info (IMDb)</a>
+        </div>
+      </section>
+
+      <section class="movie" id="material-girls">
+        <img src="material_girls.jpg" alt="Material Girls" />
+        <div class="meta">
+          <h2>Material Girls</h2>
+          <p>
+            Dos hermanas herederas lo pierden todo y deben reconstruir su vida desde cero. Me encanta porque mezcla comedia con un aprendizaje sobre la responsabilidad, el esfuerzo y lo que realmente importa más allá del lujo.
+          </p>
+          <a href="https://www.youtube.com/results?search_query=Material+Girls+trailer" target="_blank" rel="noopener">Ver tráiler en YouTube</a>
+          <a href="https://www.google.com/search?q=Material+Girls+IMDb" target="_blank" rel="noopener">Más info (IMDb)</a>
+        </div>
+      </section>
+
+      <section class="movie" id="mujercitas">
+        <img src="mujercitas.jpg" alt="Mujercitas / Little Women" />
+        <div class="meta">
+          <h2>Mujercitas (Little Women)</h2>
+          <p>
+            Basada en la novela de Louisa May Alcott, sigue a las hermanas March mientras crecen, persiguen sus sueños y enfrentan retos con amor y creatividad. Me gusta por sus personajes fuertes y el enfoque en la familia y la independencia.
+          </p>
+          <a href="https://www.youtube.com/results?search_query=Mujercitas+trailer" target="_blank" rel="noopener">Ver tráiler en YouTube</a>
+          <a href="https://www.google.com/search?q=Mujercitas+IMDb" target="_blank" rel="noopener">Más info (IMDb)</a>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
